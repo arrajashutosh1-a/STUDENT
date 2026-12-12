@@ -1,0 +1,117 @@
+# 🩸 Blood Donor Management System
+
+A responsive web-based **Blood Donor Management System** designed to help patients find potential blood donors and connect with individuals willing to donate blood during medical emergencies.
+
+---
+
+## 🚀 Features
+
+- 🩸 **Blood Donor Information Management**
+- 🔍 **Search Potential Blood Donors**
+- 📝 **Donor Registration**
+- 📋 **View Donor Information**
+- 🏥 **Blood Donation Assistance**
+- 🤝 **Donor and Patient Connectivity**
+- 📱 **Responsive Website Interface**
+- 🌐 **User-Friendly Navigation**
+
+---
+
+## 🛠️ Technologies Used
+
+- **Frontend:** HTML5, CSS3
+- **Programming:** JavaScript
+- **Additional Languages:** C, C++ (only if used in the project)
+
+---
+
+## 🎯 Project Objective
+
+To develop an accessible and user-friendly digital platform that simplifies the process of finding potential blood donors, improves communication between donors and patients, and supports blood donation during emergency situations.
+
+---
+
+## 📂 Project Structure
+
+```text
+blood-donor-management-system/
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── images/
+│
+├── index.html
+├── about.html
+├── donors.html
+├── contact.html
+└── README.md
+```
+
+*Note: Adjust the folder structure according to your actual project files.*
+
+---
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Web Browser
+- Visual Studio Code
+- Live Server Extension (recommended)
+
+### Steps
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/blood-donor-management-system.git
+   ```
+
+2. Open the project folder in Visual Studio Code.
+
+3. Install the Live Server extension.
+
+4. Open the `index.html` file.
+
+5. Right-click and select **Open with Live Server**.
+
+6. Access the website through your browser.
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of the following pages:
+
+- Homepage
+- Donor Registration Page
+- Donor Search Page
+- Donor Information Page
+- Contact Page
+
+---
+
+## 🔮 Future Improvements
+
+- 📍 Location-Based Donor Search
+- 🩸 Blood Group-Based Search Filters
+- 🔔 Emergency Blood Request Notifications
+- 👤 Donor Profile Management
+- 📊 Blood Donation Analytics
+- 🔐 User Authentication
+
+---
+
+## 👨‍💻 Author
+
+Ashutosh Raj
+
+BCA Student | Web Development Learner
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
